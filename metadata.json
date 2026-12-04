@@ -1,0 +1,6 @@
+{
+  "name": "BT Gamepad",
+  "description": "Virtual game controller for Android sending low-latency 17-byte binary state packets over Bluetooth Classic (RFCOMM/SPP) to a PC receiver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
